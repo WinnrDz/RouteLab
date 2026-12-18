@@ -1,0 +1,16 @@
+RouteLab bundles the official OpenVPN Community Windows runtime MSI.
+
+Component: OpenVPN Community 2.7.10, Windows x64 MSI
+Official MSI: https://swupdate.openvpn.org/community/releases/OpenVPN-2.7.10-I001-amd64.msi
+Official source: https://github.com/OpenVPN/openvpn
+License: GNU General Public License version 2 (GPL-2.0)
+
+The MSI is installed with the OpenVPN core engine, OpenSSL runtime, and TAP-Windows6 driver features only. The separate OpenVPN GUI and service features are excluded. See the
+OpenVPN source repository and its third-party component notices for the exact
+source and license terms applicable to each binary component. Before public
+redistribution, include the complete corresponding source for every GPL-covered
+component in the package or provide a legally compliant written offer. The
+OpenVPN source archive is bundled separately by the RouteLab build script.
+
+OpenVPN is a trademark of OpenVPN Inc. RouteLab is an independent project and
+is not affiliated with or endorsed by OpenVPN Inc.
